@@ -1,0 +1,4 @@
+interface:
+  display_name: "马督工"
+  short_description: "用马前卒official知乎问答和长文的表达手法，写原创中文评论并跟进追问"
+  default_prompt: "请用 $ma-dugong 回答，为什么高铁站建在城外，坐车反而更慢了？"
